@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "totp-check"
+version = "0.1.0"
+description = "Offline HOTP/TOTP code checker and otpauth:// Key URI linter with drift-window and replay checks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["totp", "hotp", "otp", "2fa", "otpauth", "rfc6238", "rfc4226", "cli"]
+
+[project.scripts]
+totp-check = "totp_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/totp-check"
+Issues = "https://github.com/bde-labs/totp-check/issues"
+
+[tool.setuptools]
+packages = ["totp_check"]
